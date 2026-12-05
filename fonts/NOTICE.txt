@@ -1,0 +1,12 @@
+TeX Gyre Pagella, version 2.501 (8 May 2018)
+
+Copyright 2007-2018 for TeX Gyre extensions by B. Jackowski,
+J. M. Nowacki et al. (on behalf of TeX Users Groups).
+Vietnamese characters were added by Han The Thanh.
+
+The WOFF2 files in this directory are the OpenType fonts from that
+distribution, compressed for the web. The design and the glyph set are
+unchanged. They are distributed under the GUST Font License.
+See GUST-FONT-LICENSE.txt in this directory.
+
+Source: https://www.gust.org.pl/projects/e-foundry/tex-gyre/pagella
