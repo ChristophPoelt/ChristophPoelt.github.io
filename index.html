@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Christoph Pölt</title>
-  <meta name="description" content="Christoph Pölt is an M.Sc. Computer Science student at LMU Munich, looking for internships and working-student roles in machine learning, data science and agentic AI.">
+  <meta name="description" content="Christoph Pölt is an M.Sc. Computer Science student at LMU Munich, working on machine learning and reinforcement learning, and open to internships and working-student roles.">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/texgyrepagella-regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,165 +15,74 @@
 <body class="home">
   <a class="skip" href="#content">Skip to content</a>
   <div class="page">
-    <header class="intro" id="content">
-      <p class="kicker">Munich</p>
-      <h1>Christoph Pölt</h1>
-      <p class="headline">M.Sc. Computer Science student at LMU Munich, looking for internships and working-student roles in machine learning, data science and agentic AI.</p>
-      <div class="about" id="about">
-        <h2 class="visually-hidden">About</h2>
-        <p>I am a Master's student in Computer Science at Ludwig Maximilian University of Munich (LMU) and expect to graduate in September 2027. In July 2025 I completed a B.Sc. in Computer Science plus Statistics at LMU.</p>
-        <p>My Bachelor's thesis examines gradient descent on final productive fitness landscapes in evolutionary algorithms. In the Master's program I completed an applied reinforcement learning lab and a human-robot interaction lab, and I co-authored a seminar paper on deep clustering.</p>
+    <header class="hero" id="content">
+      <div class="identity">
+        <p class="kicker">Munich</p>
+        <h1>Christoph Pölt</h1>
+        <p class="lede">M.Sc. Computer Science student at LMU Munich, working on machine learning and reinforcement learning, and open to internships and working-student roles.</p>
+        <ul class="links">
+          <li><a rel="me" href="https://github.com/ChristophPoelt">GitHub</a></li>
+          <li><a rel="me" href="https://www.linkedin.com/in/christoph-poelt">LinkedIn</a></li>
+          <li>Email: <span class="placeholder" translate="no">EMAIL_PLACEHOLDER</span></li>
+        </ul>
       </div>
+
+      <figure class="landscape">
+        <div class="stage">
+          <svg class="fallback" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+            <rect width="160" height="100" fill="#ffffff"/>
+            <ellipse cx="62" cy="48" rx="52" ry="34" fill="#ececec"/>
+            <ellipse cx="112" cy="64" rx="34" ry="22" fill="#dedede"/>
+            <ellipse cx="40" cy="70" rx="22" ry="14" fill="#e4e4e4"/>
+            <ellipse cx="62" cy="48" rx="40" ry="26" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="62" cy="48" rx="26" ry="16" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="62" cy="47" rx="12" ry="7" fill="#2a2a2a"/>
+            <ellipse cx="112" cy="64" rx="24" ry="15" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="112" cy="64" rx="11" ry="7" fill="#3a3a3a"/>
+            <ellipse cx="40" cy="70" rx="12" ry="7" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="40" cy="70" rx="4" ry="2.6" fill="#222222"/>
+          </svg>
+          <canvas id="land" tabindex="0" aria-describedby="land-cap" aria-label="Fitness landscape. Click, tap, or press Enter to start a walker that climbs to a local peak."></canvas>
+        </div>
+        <div class="controls">
+          <button type="button" id="mode-new">New landscape</button>
+          <div class="modes" role="group" aria-label="Landscape shape">
+            <button type="button" id="mode-smooth" aria-pressed="true">Smooth</button>
+            <button type="button" id="mode-rugged" aria-pressed="false">Rugged</button>
+          </div>
+        </div>
+        <figcaption id="land-cap">
+          A fitness landscape, darker where the value is higher. Click or tap to start a walker. It climbs by discrete gradient steps to a local peak. Smooth ground lets many walks reach a high peak. Rugged ground leaves them on small peaks. This illustrates my Bachelor's thesis, <em>Gradient Descent Optimizability of Final Productive Fitness Landscapes in Evolutionary Algorithms</em>, which studied discrete gradient descent on landscapes of this kind.
+          <noscript> Without JavaScript the map stays a still drawing.</noscript>
+        </figcaption>
+      </figure>
     </header>
 
-    <nav aria-labelledby="contents-label">
-      <p class="nav-label" id="contents-label">Contents</p>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#honors">Honors</a></li>
-        <li><a href="#volunteering">Volunteering</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
     <main>
-      <section id="education">
-        <h2>Education</h2>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>M.Sc. Computer Science</h3>
-            <p class="when">April 2025 to September 2027</p>
-          </div>
-          <p class="where">Ludwig Maximilian University of Munich</p>
-          <p>Expected graduation in September 2027. Focus so far: Advanced Machine Learning, Data Mining Algorithms I, deep clustering, human-robot interaction and reinforcement learning.</p>
+      <section class="work" id="work">
+        <h2>Things I've worked on</h2>
+        <article>
+          <h3>Bachelor's thesis</h3>
+          <p><em>Gradient Descent Optimizability of Final Productive Fitness Landscapes in Evolutionary Algorithms.</em> I implemented an evolutionary algorithm in Java, generated final productive fitness landscapes under various stopping criteria, and analyzed them with discrete gradient descent in Python.</p>
         </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>B.Sc. Computer Science plus Statistics</h3>
-            <p class="when">April 2021 to July 2025</p>
-          </div>
-          <p class="where">LMU Munich</p>
-          <p>Final grade 1.59. The Bachelor's thesis was graded 1.0. On the German grading scale, 1.0 is best.</p>
+        <article>
+          <h3>Applied Reinforcement Learning lab</h3>
+          <p>A team built a walking robot that learns to walk on its own, with meta-learning for hyperparameter adaptation using PPO, MAML and Meta-Gradient, in PyTorch and Gymnasium.</p>
         </article>
-      </section>
-
-      <section id="projects">
-        <h2>Projects</h2>
-        <article class="entry">
-          <div class="entry-head">
-            <h3><em>Gradient Descent Optimizability of Final Productive Fitness Landscapes in Evolutionary Algorithms</em></h3>
-            <p class="when">July 2025</p>
-          </div>
-          <p class="where">Bachelor's thesis, LMU Munich</p>
-          <p>Implemented an evolutionary algorithm in Java, generated final productive fitness landscapes under various stopping criteria, and analyzed them with discrete gradient descent in Python.</p>
+        <article>
+          <h3>Human-Robot Interaction lab</h3>
+          <p>Smart Kitchen Robotics: control system, pointing geometry and emergency-stop logic in ROS 2 Jazzy for a rail-guided Kinova Gen3.</p>
         </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Applied Reinforcement Learning lab</h3>
-            <p class="when">April 2025 to October 2025</p>
-          </div>
-          <p class="where">LMU Munich</p>
-          <p>A walking robot that learns to walk autonomously, and meta-learning for hyperparameter adaptation with PPO, MAML and Meta-Gradient. PyTorch and Gymnasium.</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Human-Robot Interaction lab</h3>
-            <p class="when">October 2025 to February 2026</p>
-          </div>
-          <p class="where">Smart Kitchen Robotics, LMU Munich</p>
-          <p>Control system, pointing geometry and emergency-stop logic for a rail-guided Kinova Gen3. ROS 2 Jazzy.</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Seminar paper on deep clustering</h3>
-            <p class="when">February 2026</p>
-          </div>
-          <p class="where">LMU Munich</p>
+        <article>
+          <h3>Deep clustering seminar</h3>
           <p>Co-author of a comparative analysis of the deep clustering architectures DEC, VaDE and ClusterGAN.</p>
         </article>
       </section>
 
-      <section id="honors">
-        <h2>Honors</h2>
-        <article class="entry">
-          <div class="entry-head">
-            <h3 lang="de">Deutschlandstipendium</h3>
-            <p class="when">2025 and 2026</p>
-          </div>
-          <p class="where">LMU Munich</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>e-fellows.net Scholarship</h3>
-            <p class="when">since April 2025</p>
-          </div>
-          <p class="where">Online scholarship</p>
-        </article>
-      </section>
-
-      <section id="volunteering">
-        <h2>Volunteering</h2>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Treasurer, chess section</h3>
-            <p class="when">since July 2025</p>
-          </div>
-          <p class="where" lang="de">TV Tegernsee 1888 e.V.</p>
-          <p>Finances and sponsoring of the chess section. Youth leader from August 2022 to August 2023, for training and tournaments.</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head">
-            <h3>Lead Mentor</h3>
-            <p class="when">since September 2022</p>
-          </div>
-          <p class="where" lang="de">Schulschach-Stipendium Miesbach</p>
-          <p>Lead mentor of a team of five mentors. Tutoring and workshops, including a media literacy workshop with Ilse Aigner in April 2026.</p>
-        </article>
-      </section>
-
-      <section id="skills">
-        <h2>Skills and languages</h2>
-        <dl class="skills">
-          <div>
-            <dt>Programming</dt>
-            <dd>Java (advanced), Python (data analysis and automation)</dd>
-          </div>
-          <div>
-            <dt>Development</dt>
-            <dd>Git, GitHub, VS Code, PyCharm, LaTeX, ROS 2 Jazzy</dd>
-          </div>
-          <div>
-            <dt>Tools and systems</dt>
-            <dd>Microsoft Office (Teams, Outlook, PowerPoint, Excel), Windows, Ubuntu Linux 24.04</dd>
-          </div>
-          <div>
-            <dt>AI and machine learning</dt>
-            <dd>Advanced Machine Learning, Data Mining, Deep Clustering, Reinforcement Learning, <span class="keep">Human-Robot Interaction</span></dd>
-          </div>
-          <div>
-            <dt>Languages</dt>
-            <dd>German (native), English (C1), French (B1), Norwegian (A1)</dd>
-          </div>
-          <div>
-            <dt>Interests</dt>
-            <dd>Chess (Elo 2200, active tournament player) and mountain hiking</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="contact">
-        <h2>Contact</h2>
-        <div class="contact">
-          <p class="where">Munich</p>
-          <ul>
-            <li><a rel="me" href="https://github.com/ChristophPoelt">github.com/ChristophPoelt</a></li>
-            <li><a rel="me" href="https://www.linkedin.com/in/christoph-poelt">linkedin.com/in/christoph-poelt</a></li>
-            <li>Email: <span class="placeholder" translate="no">EMAIL_PLACEHOLDER</span></li>
-          </ul>
-        </div>
+      <section class="bio" id="about">
+        <h2>About</h2>
+        <p>I play tournament chess (Elo 2200) and mentor young players, as lead mentor for the <span lang="de">Schulschach-Stipendium Miesbach</span> and as treasurer of the chess section at <span lang="de">TV Tegernsee 1888 e.V.</span></p>
+        <p class="facts">M.Sc. Computer Science, LMU Munich, expected September 2027. B.Sc. Computer Science plus Statistics, 2025. <span lang="de">Deutschlandstipendium</span> in 2025 and 2026, e-fellows.net since April 2025.</p>
       </section>
     </main>
 
@@ -185,5 +94,6 @@
       </p>
     </footer>
   </div>
+  <script src="js/landscape.js" defer></script>
 </body>
 </html>
