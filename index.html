@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christoph Pölt</title>
+  <meta name="description" content="Christoph Pölt is an M.Sc. Computer Science student at LMU Munich, working on machine learning and reinforcement learning, and open to internships and working-student roles.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/texgyrepagella-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/texgyrepagella-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/texgyrepagella-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="page">
+    <header class="hero" id="content">
+      <div class="identity">
+        <p class="kicker">Munich</p>
+        <h1>Christoph Pölt</h1>
+        <p class="lede">M.Sc. Computer Science student at LMU Munich, working on machine learning and reinforcement learning, and open to internships and working-student roles.</p>
+        <ul class="links">
+          <li><a rel="me" href="https://github.com/ChristophPoelt">GitHub</a></li>
+          <li><a rel="me" href="https://www.linkedin.com/in/christoph-poelt">LinkedIn</a></li>
+          <li>Email: <span class="placeholder" translate="no">EMAIL_PLACEHOLDER</span></li>
+        </ul>
+      </div>
+
+      <figure class="landscape">
+        <div class="stage">
+          <svg class="fallback" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+            <rect width="160" height="100" fill="#ffffff"/>
+            <ellipse cx="62" cy="48" rx="52" ry="34" fill="#ececec"/>
+            <ellipse cx="112" cy="64" rx="34" ry="22" fill="#dedede"/>
+            <ellipse cx="40" cy="70" rx="22" ry="14" fill="#e4e4e4"/>
+            <ellipse cx="62" cy="48" rx="40" ry="26" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="62" cy="48" rx="26" ry="16" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="62" cy="47" rx="12" ry="7" fill="#2a2a2a"/>
+            <ellipse cx="112" cy="64" rx="24" ry="15" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="112" cy="64" rx="11" ry="7" fill="#3a3a3a"/>
+            <ellipse cx="40" cy="70" rx="12" ry="7" fill="none" stroke="#000000" stroke-width="0.55"/>
+            <ellipse cx="40" cy="70" rx="4" ry="2.6" fill="#222222"/>
+          </svg>
+          <canvas id="land" tabindex="0" aria-describedby="land-cap" aria-label="Fitness landscape. Click, tap, or press Enter to start a walker that climbs to a local peak."></canvas>
+        </div>
+        <div class="controls">
+          <button type="button" id="mode-new">New landscape</button>
+          <div class="modes" role="group" aria-label="Landscape shape">
+            <button type="button" id="mode-smooth" aria-pressed="true">Smooth</button>
+            <button type="button" id="mode-rugged" aria-pressed="false">Rugged</button>
+          </div>
+        </div>
+        <figcaption id="land-cap">
+          A fitness landscape, darker where the value is higher. Click or tap to start a walker. It climbs by discrete gradient steps to a local peak. Smooth ground lets many walks reach a high peak. Rugged ground leaves them on small peaks. This illustrates my Bachelor's thesis, <em>Gradient Descent Optimizability of Final Productive Fitness Landscapes in Evolutionary Algorithms</em>, which studied discrete gradient descent on landscapes of this kind.
+          <noscript> Without JavaScript the map stays a still drawing.</noscript>
+        </figcaption>
+      </figure>
+    </header>
+
+    <main>
+      <section class="work" id="work">
+        <h2>Things I've worked on</h2>
+        <article>
+          <h3>Bachelor's thesis</h3>
+          <p><em>Gradient Descent Optimizability of Final Productive Fitness Landscapes in Evolutionary Algorithms.</em> I implemented an evolutionary algorithm in Java, generated final productive fitness landscapes under various stopping criteria, and analyzed them with discrete gradient descent in Python.</p>
+        </article>
+        <article>
+          <h3>Applied Reinforcement Learning lab</h3>
+          <p>A team built a walking robot that learns to walk on its own, with meta-learning for hyperparameter adaptation using PPO, MAML and Meta-Gradient, in PyTorch and Gymnasium.</p>
+        </article>
+        <article>
+          <h3>Human-Robot Interaction lab</h3>
+          <p>Smart Kitchen Robotics: control system, pointing geometry and emergency-stop logic in ROS 2 Jazzy for a rail-guided Kinova Gen3.</p>
+        </article>
+        <article>
+          <h3>Deep clustering seminar</h3>
+          <p>Co-author of a comparative analysis of the deep clustering architectures DEC, VaDE and ClusterGAN.</p>
+        </article>
+      </section>
+
+      <section class="bio" id="about">
+        <h2>About</h2>
+        <p>I play tournament chess (Elo 2200) and mentor young players, as lead mentor for the <span lang="de">Schulschach-Stipendium Miesbach</span> and as treasurer of the chess section at <span lang="de">TV Tegernsee 1888 e.V.</span></p>
+        <p class="facts">M.Sc. Computer Science, LMU Munich, expected September 2027. B.Sc. Computer Science plus Statistics, 2025. <span lang="de">Deutschlandstipendium</span> in 2025 and 2026, e-fellows.net since April 2025.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p><a href="index.html">Christoph Pölt</a></p>
+      <p class="footer-links">
+        <a href="impressum.html" lang="de">Impressum</a>
+        <a href="datenschutz.html" lang="de">Datenschutz</a>
+      </p>
+    </footer>
+  </div>
+  <script src="js/landscape.js" defer></script>
+</body>
+</html>
